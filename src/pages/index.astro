@@ -1,7 +1,7 @@
 ---
 import AgencyHero from '@/agency/AgencyHero.astro'
 import Contact from '@/agency/Contact.astro'
-// import Process from '@/agency/Process.astro'
+import Process from '@/agency/Process.astro'
 import Products from '@/agency/Products.astro'
 import Services from '@/agency/Services.astro'
 import WhyUs from '@/agency/WhyUs.astro'
@@ -12,8 +12,8 @@ import Layout from '@/shared/layouts/Layout.astro'
 ---
 
 <Layout
-  title='Gadmin - Ecosistema Digital para Emprendedores y PyMEs | Conty, Shop y más'
-  description='Gadmin construye el mejor ecosistema digital para emprendedores y PyMEs. Conty para administrar tus ventas, Shop para tu tienda online, y aplicaciones conectadas diseñadas escuchando a nuestros clientes.'
+  title='Gadmin — Sell y Conty | Atención 24/7 y finanzas para hacer crecer tu negocio'
+  description='Gadmin opera la atención comercial y las finanzas de tu negocio. Gadmin Sell te cierra las ventas en WhatsApp 24/7. Gadmin Conty te ayuda con cada ingreso y gasto para decidir cómo crecer y recuperar tu tiempo.'
   withSEO={true}
 >
   <AgencySchema slot='schema' />
@@ -22,7 +22,7 @@ import Layout from '@/shared/layouts/Layout.astro'
   <Products />
   <Services />
   <WhyUs />
-  <!-- <Process /> -->
+  <Process />
   <Contact />
   <Footer />
 </Layout>

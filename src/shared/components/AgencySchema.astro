@@ -2,7 +2,7 @@
 /**
  * Rich Structured Data schemas for Gadmin Agency (index page)
  * - Organization: identity, social profiles & logo
- * - ProfessionalService: Gadmin as a software development agency
+ * - ProfessionalService: Gadmin as an agency with Sell and Conty
  * - WebPage: main landing page markup
  *
  * Docs: https://developers.google.com/search/docs/appearance/structured-data
@@ -15,9 +15,9 @@ const organizationSchema = {
   '@id': 'https://gadmin.app/#organization',
   'url': 'https://gadmin.app',
   'name': 'Gadmin',
-  'alternateName': 'Gadmin App',
+  'alternateName': ['Gadmin Sell', 'Gadmin Conty'],
   'description':
-    'Agencia de desarrollo de software a medida. Diseñamos, desarrollamos y lanzamos aplicaciones web, móviles, automatización e inteligencia artificial para empresas.',
+    'Agencia que opera la atención comercial y las finanzas de negocios. Gadmin Sell te cierra las ventas en WhatsApp 24/7. Gadmin Conty te ayuda con ingresos y gastos para decidir cómo crecer.',
   'logo': {
     '@type': 'ImageObject',
     'url': 'https://gadmin.app/logo-bg-squared-dark.png',
@@ -42,49 +42,42 @@ const professionalServiceSchema = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
   '@id': 'https://gadmin.app/#service',
-  'name': 'Gadmin — Agencia de Software a Medida',
+  'name': 'Gadmin — Sell y Conty',
   'url': 'https://gadmin.app',
   'description':
-    'Diseñamos, desarrollamos y lanzamos software a medida que transforma tu negocio. Aplicaciones web, móviles, automatización e inteligencia artificial.',
+    'Operamos la atención comercial y las finanzas de tu negocio para que vendas más, veas tu dinero con claridad y recuperes tiempo para crecer.',
   'provider': { '@id': 'https://gadmin.app/#organization' },
   'areaServed': {
     '@type': 'Place',
     'name': 'Latinoamérica y España',
   },
   'serviceType': [
-    'Desarrollo de Software a Medida',
-    'Aplicaciones Web',
-    'Aplicaciones Móviles',
-    'Automatización de Procesos',
-    'Inteligencia Artificial',
-    'Consultoría Tecnológica',
+    'Atención comercial por WhatsApp',
+    'Cierre de ventas 24/7',
+    'Control de ingresos y egresos',
+    'Análisis de ventas',
+    'Estrategia de crecimiento para negocios',
   ],
   'hasOfferCatalog': {
     '@type': 'OfferCatalog',
-    'name': 'Servicios de Desarrollo de Software',
+    'name': 'Agencias Gadmin',
     'itemListElement': [
       {
         '@type': 'Offer',
         'itemOffered': {
           '@type': 'Service',
-          'name': 'Desarrollo Web a Medida',
-          'description': 'Aplicaciones web escalables con las últimas tecnologías.',
+          'name': 'Gadmin Sell',
+          'description':
+            'Atención comercial 24/7 en WhatsApp: respuesta, seguimiento y cierre de ventas.',
         },
       },
       {
         '@type': 'Offer',
         'itemOffered': {
           '@type': 'Service',
-          'name': 'Desarrollo Móvil',
-          'description': 'Apps móviles nativas y multiplataforma para iOS y Android.',
-        },
-      },
-      {
-        '@type': 'Offer',
-        'itemOffered': {
-          '@type': 'Service',
-          'name': 'Automatización e IA',
-          'description': 'Automatización de procesos empresariales con inteligencia artificial.',
+          'name': 'Gadmin Conty',
+          'description':
+            'Registro de ingresos y egresos, lectura de ventas por hora y producto, y recomendaciones para crecer.',
         },
       },
     ],
@@ -97,9 +90,9 @@ const webPageSchema = {
   '@type': 'WebPage',
   '@id': 'https://gadmin.app/#webpage',
   'url': 'https://gadmin.app',
-  'name': 'Gadmin - Agencia de Software a Medida | Apps, Webs y Automatización',
+  'name': 'Gadmin — Sell y Conty | Atención 24/7 y finanzas para hacer crecer tu negocio',
   'description':
-    'Diseñamos, desarrollamos y lanzamos software a medida que transforma tu negocio. Aplicaciones web, móviles, automatización e inteligencia artificial. Tu equipo de tecnología.',
+    'Gadmin opera la atención comercial y las finanzas de tu negocio. Gadmin Sell te cierra las ventas en WhatsApp 24/7. Gadmin Conty te ayuda con cada ingreso y gasto para decidir cómo crecer.',
   'isPartOf': {
     '@type': 'WebSite',
     '@id': 'https://gadmin.app/#website',

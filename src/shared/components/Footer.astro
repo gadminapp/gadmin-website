@@ -12,21 +12,23 @@ import Instagram from './icons/Instagram.astro'
         <Image src={logoBg} width={48} height={48} alt='Logo de Gadmin' />
         <div>
           <p class='footer-agency-name'>Gadmin</p>
-          <p class='footer-agency-tagline'>Software a medida que impulsa tu negocio</p>
+          <p class='footer-agency-tagline'>
+            Atención, claridad y crecimiento para quien dirige el negocio
+          </p>
         </div>
       </div>
       <div class='footer-agency-links'>
         <div class='footer-link-group'>
           <p class='footer-link-group-title'>Navegación</p>
-          <a href='#services'>Servicios</a>
-          <a href='#products'>Productos</a>
-          <a href='#process'>Proceso</a>
+          <a href='#agencias'>Agencias</a>
+          <a href='#valor'>Resultados</a>
+          <a href='#proceso'>Cómo funciona</a>
           <a href='#contact'>Contacto</a>
         </div>
         <div class='footer-link-group'>
-          <p class='footer-link-group-title'>Productos</p>
-          <a href='https://gadminconty.com'>Gadmin Conty</a>
-          <a href='https://gadmin.shop'>Gadmin Shop</a>
+          <p class='footer-link-group-title'>Agencias</p>
+          <a href='#sell' class='footer-link--sell'>Sell · Atención 24/7</a>
+          <a href='#conty'>Conty · Finanzas</a>
         </div>
         <div class='footer-link-group'>
           <p class='footer-link-group-title'>Síguenos</p>
@@ -140,6 +142,15 @@ import Instagram from './icons/Instagram.astro'
 
   .footer-link-group a:visited {
     color: rgba(255, 255, 255, 0.6);
+  }
+
+  .footer-link-group a.footer-link--sell,
+  .footer-link-group a.footer-link--sell:visited {
+    color: #ffe8d5;
+  }
+
+  .footer-link-group a.footer-link--sell:hover {
+    color: #fff;
   }
 
   .footer-socials {

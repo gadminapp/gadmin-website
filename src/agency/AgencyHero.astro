@@ -15,41 +15,45 @@ import Icon from '@/shared/components/Icon.astro'
     <div class='hero-content wrapper' data-aos='fade-up'>
       <div class='hero-badge' data-aos='fade-down' data-aos-delay='200'>
         <span class='hero-badge-dot'></span>
-        Ecosistema definitivo para emprendedores
+        Agencia para quien está detrás del negocio
       </div>
 
       <h1 class='hero-title'>
-        El <span class='text-gradient'>ecosistema digital</span> que estabas buscando para hacer <span
-          class='text-gradient'>crecer</span
-        > tu negocio.
+        Atendemos tus ventas. Ordenamos tu dinero.
+        <span class='text-gradient'>Te devolvemos el tiempo.</span>
       </h1>
 
       <p class='hero-subtitle'>
-        Creamos y conectamos las mejores aplicaciones para PyMEs. Administra tus ventas y gastos con
-        Conty, despliega tu tienda online al instante con Shop, y maneja todo tu negocio desde
-        nuestro ecosistema.
+        Gadmin opera tu negocio comercial y financiero para que vendas más, veas con claridad a
+        dónde va cada centavo y puedas crecer. Gadmin Sell te cierra las ventas en WhatsApp las 24
+        horas. Gadmin Conty te ayuda con cada ingreso y cada gasto para llegar a la próxima
+        decisión.
       </p>
 
       <div class='hero-cta-group'>
         <a href='#contact' class='hero-cta-btn' id='hero-contact-btn'>
-          Hablar con un consultor
+          Quiero que mi negocio crezca
           <span class='hero-cta-arrow'><Icon name='arrow-right' size={20} /></span>
         </a>
-        <a href='#products' class='hero-cta-secondary'> Explorar aplicaciones </a>
+        <a href='#agencias' class='hero-cta-secondary'> Conocer Sell y Conty </a>
+      </div>
+
+      <div class='hero-outcomes' data-aos='fade-up' data-aos-delay='300'>
+        <span>Tiempo para dirigir</span>
+        <span class='hero-outcomes-dot'></span>
+        <span>Más ventas cerradas</span>
+        <span class='hero-outcomes-dot'></span>
+        <span>Dinero con rumbo</span>
       </div>
 
       <div class='hero-ecosystem-pills' data-aos='fade-up' data-aos-delay='400'>
         <span class='ecosystem-pill'>
-          <span class='ecosystem-pill-dot' style='background:#00CC07'></span>
-          Conty · Ventas y Gastos
+          <span class='ecosystem-pill-dot' style='background:#FFE8D5'></span>
+          Sell · Atención comercial 24/7
         </span>
         <span class='ecosystem-pill'>
-          <span class='ecosystem-pill-dot' style='background:#FFB200'></span>
-          Shop · Tienda Online
-        </span>
-        <span class='ecosystem-pill ecosystem-pill--faded'>
-          <span class='ecosystem-pill-dot' style='background:#9AAEBA'></span>
-          Más aplicaciones pronto
+          <span class='ecosystem-pill-dot' style='background:#00CC07'></span>
+          Conty · Finanzas y estrategia
         </span>
       </div>
     </div>
@@ -116,7 +120,7 @@ import Icon from '@/shared/components/Icon.astro'
     height: 300px;
     top: 40%;
     left: 50%;
-    background: rgba(99, 102, 241, 0.08);
+    background: rgba(61, 220, 132, 0.07);
     animation: pulse-glow 12s ease-in-out infinite;
   }
 
@@ -147,7 +151,7 @@ import Icon from '@/shared/components/Icon.astro'
     align-items: center;
     text-align: center;
     gap: 1.5rem;
-    max-width: 820px;
+    max-width: 860px;
     margin: 0 auto;
     padding: 0;
   }
@@ -170,7 +174,7 @@ import Icon from '@/shared/components/Icon.astro'
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: #22c55e;
+    background: #3ddc84;
     animation: blink 2s ease-in-out infinite;
     flex-shrink: 0;
   }
@@ -186,12 +190,12 @@ import Icon from '@/shared/components/Icon.astro'
   }
 
   .hero-title {
-    font-size: 3.5rem;
+    font-size: 3.35rem;
     font-weight: 800;
-    line-height: 1.1;
+    line-height: 1.12;
     color: var(--white);
     margin: 0;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.03em;
   }
 
   .hero-subtitle {
@@ -199,7 +203,7 @@ import Icon from '@/shared/components/Icon.astro'
     line-height: 1.65;
     color: rgba(255, 255, 255, 0.6);
     margin: 0;
-    max-width: 660px;
+    max-width: 680px;
     font-weight: 400;
   }
 
@@ -288,14 +292,32 @@ import Icon from '@/shared/components/Icon.astro'
     color: rgba(255, 255, 255, 0.75);
   }
 
-  /* Ecosystem pills */
+  .hero-outcomes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .hero-outcomes-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.28);
+  }
+
   .hero-ecosystem-pills {
     display: flex;
     align-items: center;
     gap: 0.75rem;
     flex-wrap: wrap;
     justify-content: center;
-    margin-top: 0.5rem;
   }
 
   .ecosystem-pill {
@@ -310,10 +332,6 @@ import Icon from '@/shared/components/Icon.astro'
     font-size: 0.8rem;
     font-weight: 500;
     letter-spacing: 0.01em;
-  }
-
-  .ecosystem-pill--faded {
-    opacity: 0.55;
   }
 
   .ecosystem-pill-dot {

@@ -1,347 +1,166 @@
 ---
 import contyLogoBg from '@/assets/img/conty-logo.webp'
-import shopLogoBg from '@/assets/img/shop-logo.webp'
+import sellLogoBg from '@/assets/img/sell-logo.webp'
 import Icon from '@/shared/components/Icon.astro'
 ---
 
-<section class='products' id='products'>
+<section class='agencies' id='agencias'>
   <div class='wrapper'>
-    <div class='products-header' data-aos='fade-up'>
-      <span class='products-label'>El Ecosistema Gadmin</span>
-      <h2 class='products-title'>
-        Nuestras aplicaciones <span>para que tu negocio gane</span>
+    <div class='agencies-header' data-aos='fade-up'>
+      <span class='agencies-label'>Las agencias de Gadmin</span>
+      <h2 class='agencies-title'>
+        Dos equipos. Un resultado: <span>tu negocio libre para crecer</span>
       </h2>
-      <p class='products-subtitle'>
-        Creamos aplicaciones pensadas específicamente para emprendedores y PyMEs. Un ecosistema
-        conectado para que vendas más, gastes menos y tomes el control total de tu negocio.
+      <p class='agencies-subtitle'>
+        Sell se ocupa de que cada cliente reciba respuesta y cada conversación pueda cerrar. Conty
+        se ocupa de que cada centavo que entra y sale quede claro, medido y convertido en una decisión.
       </p>
     </div>
 
-    <div class='product-showcase'>
-      <!-- Conty: Featured product -->
-      <div class='product-card product-card--featured' data-aos='fade-up' data-aos-delay='100'>
-        <div class='product-card-badge' style='display:inline-flex;align-items:center;gap:4px;'>
-          <Icon name='rocket-launch' size={14} /> Flujo de caja inteligente
-        </div>
-        <div class='product-card-content'>
-          <div class='product-card-header'>
-            <div class='product-icon-wrap product-icon-wrap--conty'>
-              <img src={contyLogoBg.src} alt='Conty logo' class='product-icon-img' />
-            </div>
-            <div>
-              <h3 class='product-name'>Conty</h3>
-              <p class='product-tagline'>Control inteligente de tu flujo de caja</p>
-            </div>
+    <div class='agency-list'>
+      <article class='agency-card agency-card--sell' id='sell' data-aos='fade-up' data-aos-delay='80'>
+        <div class='agency-card-main'>
+          <div class='agency-brand'>
+            <img src={sellLogoBg.src} alt='' class='agency-logo agency-logo--sell' width='44' height='44' />
+            <p class='agency-kicker agency-kicker--sell'>Gadmin Sell</p>
           </div>
-          <p class='product-description'>
-            Olvídate de las hojas de cálculo. Conty centraliza todos tus ingresos y egresos, detecta
-            gastos ocultos, proyecta tu flujo de caja y te da la claridad financiera que necesitas
-            para tomar decisiones con confianza — en tiempo real.
+          <h3 class='agency-name'>Atención comercial 24/7</h3>
+          <p class='agency-line'>
+            Tu negocio nunca duerme: respondemos al instante, resolvemos objeciones y cerramos
+            ventas en WhatsApp a cualquier hora.
           </p>
-          <ul class='product-features'>
+          <ul class='agency-points'>
             <li>
-              <span class='product-feature-check'
-                ><Icon name='check' size={16} strokeWidth={3} /></span
-              >
-              Registro de ingresos y egresos en segundos
+              <span class='point-check point-check--sell'><Icon name='check' size={16} strokeWidth={3} /></span>
+              Atención continua para que ningún cliente se quede esperando
             </li>
             <li>
-              <span class='product-feature-check'
-                ><Icon name='check' size={16} strokeWidth={3} /></span
-              >
-              Categorías y métodos de pago personalizados
+              <span class='point-check point-check--sell'><Icon name='check' size={16} strokeWidth={3} /></span>
+              Seguimiento, catálogo, objeciones y cierre dentro del mismo chat
             </li>
             <li>
-              <span class='product-feature-check'
-                ><Icon name='check' size={16} strokeWidth={3} /></span
-              >
-              Detección de gastos ocultos y pérdidas silenciosas
+              <span class='point-check point-check--sell'><Icon name='check' size={16} strokeWidth={3} /></span>
+              Ventas que siguen entrando cuando la tienda ya cerró
             </li>
             <li>
-              <span class='product-feature-check'
-                ><Icon name='check' size={16} strokeWidth={3} /></span
-              >
-              Dashboard financiero con métricas en tiempo real
+              <span class='point-check point-check--sell'><Icon name='check' size={16} strokeWidth={3} /></span>
+              Tú recuperas las horas que hoy se van en contestar mensajes
             </li>
           </ul>
-          <div class='product-cta-row'>
-            <a
-              href='https://gadminconty.com'
-              target='_blank'
-              rel='noopener noreferrer'
-              class='product-cta-btn'
-              id='product-conty-btn'
-            >
-              Conocer Conty
-              <span class='product-cta-arrow'><Icon name='arrow-right' size={16} /></span>
-            </a>
-            <div class='product-status'>
-              <span class='product-status-dot'></span>
-              Disponible · Gratis
+          <a href='#contact' class='agency-cta agency-cta--sell' id='agency-sell-cta'>
+            Quiero que Sell atienda mi WhatsApp
+            <span class='agency-cta-arrow'><Icon name='arrow-right' size={16} /></span>
+          </a>
+        </div>
+        <div class='agency-panel' aria-hidden='true'>
+          <div class='chat'>
+            <div class='chat-top'>
+              <span class='chat-dot'></span>
+              WhatsApp · Sell
             </div>
+            <div class='bubble bubble--in'>¿Sigue disponible el body negro en M?</div>
+            <div class='bubble bubble--out'>Sí, en M. Te armo el look con el complemento que más se lleva.</div>
+            <div class='bubble bubble--in'>Perfecto, ¿me lo apartas?</div>
+            <div class='bubble bubble--out bubble--close'>Listo. Venta cerrada · 9:41 p. m.</div>
           </div>
         </div>
-        <div class='product-card-visual'>
-          <div class='conty-phone-wrap'>
-            <div class='conty-phone-glow'></div>
-            <div class='conty-phone-outer'>
-              <div class='conty-phone-screen'>
-                <!-- Green header -->
-                <div class='conty-screen-header'>
-                  <div class='conty-screen-header-top'>
-                    <div>
-                      <p class='conty-screen-hi'>Hola, Carlos</p>
-                      <p class='conty-screen-panel'>Panel Semanal</p>
-                    </div>
-                    <div class='conty-screen-icon-box'>
-                      <svg
-                        xmlns='http://www.w3.org/2000/svg'
-                        width='16'
-                        height='16'
-                        viewBox='0 0 24 24'
-                        fill='none'
-                        stroke='white'
-                        stroke-width='2'
-                        stroke-linecap='round'
-                        stroke-linejoin='round'
-                        ><path d='M16 7h6v6'></path><path d='m22 7-8.5 8.5-5-5L2 17'></path></svg
-                      >
-                    </div>
-                  </div>
-                </div>
-                <!-- White body -->
-                <div class='conty-screen-body'>
-                  <!-- Goal card -->
-                  <div class='conty-goal-card'>
-                    <div class='conty-goal-top'>
-                      <span class='conty-goal-label'>Meta semanal</span>
-                      <span class='conty-goal-pct'>72%</span>
-                    </div>
-                    <div class='conty-goal-track'>
-                      <div class='conty-goal-fill'></div>
-                    </div>
-                    <div class='conty-goal-amount'>$5,040 / $7,000</div>
-                  </div>
-                  <!-- Transactions -->
-                  <div class='conty-tx-list'>
-                    <div class='conty-tx-row'>
-                      <span class='conty-tx-concept'>Venta ropa</span>
-                      <span class='conty-tx-val conty-tx-val--in'>+$350</span>
-                    </div>
-                    <div class='conty-tx-row'>
-                      <span class='conty-tx-concept'>Proveedor tela</span>
-                      <span class='conty-tx-val conty-tx-val--out'>-$120</span>
-                    </div>
-                    <div class='conty-tx-row'>
-                      <span class='conty-tx-concept'>Venta accesorios</span>
-                      <span class='conty-tx-val conty-tx-val--in'>+$180</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class='conty-phone-shadow'></div>
-          </div>
-        </div>
-      </div>
+      </article>
 
-      <!-- Shop: Secondary product -->
-      <div class='product-card product-card--shop' data-aos='fade-up' data-aos-delay='200'>
-        <div
-          class='product-card-badge product-card-badge--shop'
-          style='display:inline-flex;align-items:center;gap:4px;'
-        >
-          <Icon name='shopping-cart' size={14} /> Catálogo/Menu digital
-        </div>
-        <div class='product-card-content'>
-          <div class='product-card-header'>
-            <div class='product-icon-wrap product-icon-wrap--shop'>
-              <img src={shopLogoBg.src} alt='Shop logo' class='product-icon-img' />
-            </div>
-            <div>
-              <h3 class='product-name'>Shop</h3>
-              <p class='product-tagline product-tagline--shop'>
-                Tu tienda online lista para vender
-              </p>
-            </div>
+      <article class='agency-card agency-card--conty' id='conty' data-aos='fade-up' data-aos-delay='160'>
+        <div class='agency-card-main'>
+          <div class='agency-brand'>
+            <img src={contyLogoBg.src} alt='' class='agency-logo' width='44' height='44' />
+            <p class='agency-kicker agency-kicker--conty'>Gadmin Conty</p>
           </div>
-          <p class='product-description'>
-            Vende online sin complicaciones. Crea tu catálogo, acepta pagos y gestiona pedidos desde
-            un solo lugar. Ideal para PyMEs que quieren vender por WhatsApp, redes y web sin
-            depender de marketplaces con altas comisiones.
+          <h3 class='agency-name'>Finanzas claras y decisiones de crecimiento</h3>
+          <p class='agency-line'>
+            Nos cuentas qué entró y qué salió. Te devolvemos qué producto vende, a qué hora, dónde
+            se va el margen y qué hacer la próxima semana.
           </p>
-          <ul class='product-features'>
+          <ul class='agency-points'>
             <li>
-              <span class='product-feature-check'
+              <span class='point-check point-check--conty'
                 ><Icon name='check' size={16} strokeWidth={3} /></span
               >
-              Catálogo digital de carga instantánea
+              Envías ventas y gastos por WhatsApp: audio, texto o comprobante
             </li>
             <li>
-              <span class='product-feature-check'
+              <span class='point-check point-check--conty'
                 ><Icon name='check' size={16} strokeWidth={3} /></span
               >
-              Carrito de compras directo a WhatsApp
+              Registramos hora, monto y producto de cada movimiento
             </li>
             <li>
-              <span class='product-feature-check'
+              <span class='point-check point-check--conty'
                 ><Icon name='check' size={16} strokeWidth={3} /></span
               >
-              Sin knowledge técnico, listo en 24 horas
+              Informe con la salud real de tu caja, no una lista de números sueltos
             </li>
             <li>
-              <span class='product-feature-check'
+              <span class='point-check point-check--conty'
                 ><Icon name='check' size={16} strokeWidth={3} /></span
               >
-              Integrado con Conty para ver tus ventas al instante
+              Consejos de promociones, horarios y reducción de gastos
             </li>
           </ul>
-          <div class='product-cta-row'>
-            <a
-              href='https://gadmin.shop'
-              target='_blank'
-              rel='noopener noreferrer'
-              class='product-cta-btn product-cta-btn--shop'
-              id='product-shop-btn'
-            >
-              Conocer Shop
-              <span class='product-cta-arrow'><Icon name='arrow-right' size={16} /></span>
-            </a>
-            <div class='product-status'>
-              <span class='product-status-dot product-status-dot--yellow'></span>
-              Early Access · Preventa activa
-            </div>
-          </div>
+          <a href='#contact' class='agency-cta agency-cta--conty' id='agency-conty-cta'>
+            Quiero claridad sobre mi dinero
+            <span class='agency-cta-arrow'><Icon name='arrow-right' size={16} /></span>
+          </a>
         </div>
-        <div class='product-card-visual'>
-          <div class='shop-phone-wrap'>
-            <div class='shop-phone-glow'></div>
-            <div class='shop-phone-outer'>
-              <div class='shop-phone-screen'>
-                <!-- Amber header -->
-                <div class='shop-screen-header'>
-                  <div class='shop-screen-header-top'>
-                    <div>
-                      <p class='shop-screen-hi'>Mi Tienda</p>
-                      <p class='shop-screen-panel'>Catálogo Online</p>
-                    </div>
-                    <div class='shop-screen-icon-box'>
-                      <svg
-                        xmlns='http://www.w3.org/2000/svg'
-                        width='16'
-                        height='16'
-                        viewBox='0 0 24 24'
-                        fill='none'
-                        stroke='#2D3339'
-                        stroke-width='2'
-                        stroke-linecap='round'
-                        stroke-linejoin='round'
-                        ><path d='M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z'></path><line
-                          x1='3'
-                          x2='21'
-                          y1='6'
-                          y2='6'></line><path d='M16 10a4 4 0 0 1-8 0'></path></svg
-                      >
-                    </div>
-                  </div>
-                </div>
-                <!-- White body -->
-                <div class='shop-screen-body'>
-                  <div class='shop-product-card'>
-                    <div class='shop-product-img shop-product-img--1'></div>
-                    <div class='shop-product-info'>
-                      <div class='shop-product-name-line'></div>
-                      <div class='shop-product-price'>$35.00</div>
-                      <div class='shop-product-btn'>Agregar al carrito</div>
-                    </div>
-                  </div>
-                  <div class='shop-product-card'>
-                    <div class='shop-product-img shop-product-img--2'></div>
-                    <div class='shop-product-info'>
-                      <div class='shop-product-name-line'></div>
-                      <div class='shop-product-price'>$22.50</div>
-                      <div class='shop-product-btn'>Agregar al carrito</div>
-                    </div>
-                  </div>
-                  <div class='shop-cart-badge'>
-                    <svg
-                      xmlns='http://www.w3.org/2000/svg'
-                      width='12'
-                      height='12'
-                      viewBox='0 0 24 24'
-                      fill='none'
-                      stroke='#2D3339'
-                      stroke-width='2.5'
-                      stroke-linecap='round'
-                      stroke-linejoin='round'
-                      ><path d='M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z'></path><line
-                        x1='3'
-                        x2='21'
-                        y1='6'
-                        y2='6'></line><path d='M16 10a4 4 0 0 1-8 0'></path></svg
-                    >
-                    2 productos · $57.50
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class='shop-phone-shadow'></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Coming soon teaser -->
-      <div class='products-coming-soon' data-aos='fade-up' data-aos-delay='300'>
-        <div class='coming-soon-card'>
-          <span class='coming-soon-icon'><Icon name='light-bulb' size={32} /></span>
-          <div>
-            <p class='coming-soon-title'>El ecosistema sigue creciendo</p>
-            <p class='coming-soon-text'>
-              Conty y Shop son solo el comienzo. Estamos construyendo más herramientas conectadas
-              entre sí para que cada parte de tu negocio funcione mejor, junta.
+        <div class='agency-panel' aria-hidden='true'>
+          <div class='report'>
+            <p class='report-kicker'>Informe de la semana</p>
+            <p class='report-figure'>Mejor hora<span>Viernes · 5:00 p. m.</span></p>
+            <p class='report-figure'>Producto que mueve la caja<span>Body negro</span></p>
+            <p class='report-advice'>
+              El 30% duda con la talla en el chat. Una guía de medidas en la primera respuesta sube
+              el cierre esta semana.
             </p>
           </div>
         </div>
-      </div>
+      </article>
     </div>
+
+    <p class='agencies-note' data-aos='fade-up'>
+      Puedes trabajar con Sell, con Conty o con las dos. El crecimiento se acelera cuando la venta
+      que entra por WhatsApp y el dinero de la caja se leen juntos.
+    </p>
   </div>
 </section>
 
 <style>
-  .products {
-    padding: 6rem 1rem;
+  .agencies {
+    padding: 6rem 1rem 5rem;
     background: var(--shade-03);
     position: relative;
     overflow: hidden;
   }
 
-  .products::before {
+  .agencies::before {
     content: '';
     position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: radial-gradient(ellipse at 20% 50%, rgba(77, 93, 239, 0.05) 0%, transparent 50%),
-      radial-gradient(ellipse at 80% 20%, rgba(20, 238, 244, 0.04) 0%, transparent 50%);
+    inset: 0;
+    background: radial-gradient(ellipse at 15% 20%, rgba(61, 220, 132, 0.06) 0%, transparent 42%),
+      radial-gradient(ellipse at 85% 80%, rgba(0, 204, 7, 0.05) 0%, transparent 46%);
     pointer-events: none;
   }
 
-  .products-header {
+  .agencies-header {
     text-align: center;
-    max-width: 700px;
+    max-width: 740px;
     margin: 0 auto 3.5rem;
     position: relative;
     z-index: 1;
   }
 
-  .products-label {
+  .agencies-label {
     display: inline-block;
     padding: 0.3rem 1rem;
     border-radius: 999px;
-    background: rgba(0, 204, 7, 0.08);
-    border: 1px solid rgba(0, 204, 7, 0.2);
-    color: #00cc07;
+    background: rgba(61, 220, 132, 0.08);
+    border: 1px solid rgba(61, 220, 132, 0.22);
+    color: #3ddc84;
     font-size: 0.85rem;
     font-weight: 600;
     text-transform: uppercase;
@@ -349,29 +168,30 @@ import Icon from '@/shared/components/Icon.astro'
     margin-bottom: 1.25rem;
   }
 
-  .products-title {
+  .agencies-title {
     font-size: var(--48-pt);
     font-weight: 800;
     color: var(--white);
     margin: 0 0 1rem;
     line-height: 1.15;
+    letter-spacing: -0.02em;
   }
 
-  .products-title span {
-    background: linear-gradient(135deg, var(--primary), var(--accent));
+  .agencies-title span {
+    background: linear-gradient(135deg, #3ddc84, var(--accent));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
 
-  .products-subtitle {
+  .agencies-subtitle {
     font-size: 1.1rem;
     color: rgba(255, 255, 255, 0.55);
-    line-height: 1.6;
+    line-height: 1.65;
     margin: 0;
     font-weight: 400;
   }
 
-  .product-showcase {
+  .agency-list {
     position: relative;
     z-index: 1;
     max-width: 72rem;
@@ -381,642 +201,288 @@ import Icon from '@/shared/components/Icon.astro'
     gap: 1.5rem;
   }
 
-  .product-card {
+  .agency-card {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 3rem;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 2.5rem;
+    align-items: center;
     background: rgba(255, 255, 255, 0.03);
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 1.5rem;
-    padding: 3rem;
-    position: relative;
-    overflow: hidden;
-    transition: border-color 0.3s ease;
+    padding: 2.5rem;
   }
 
-  .product-card--featured {
+  .agency-card--sell {
+    background: #2f081b;
+    border-color: rgba(255, 232, 213, 0.28);
+  }
+
+  .agency-card--conty {
     border-color: rgba(0, 204, 7, 0.2);
   }
 
-  .product-card--featured:hover {
-    border-color: rgba(0, 204, 7, 0.38);
-  }
-
-  .product-card--shop {
-    border-color: rgba(255, 178, 0, 0.18);
-  }
-
-  .product-card--shop:hover {
-    border-color: rgba(255, 178, 0, 0.35);
-  }
-
-  .product-card-badge {
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    background: #00cc07;
-    color: #082109;
-    font-size: 0.75rem;
+  .agency-kicker {
+    margin: 0;
+    font-size: 0.8rem;
     font-weight: 700;
-    padding: 0.3rem 0.8rem;
-    border-radius: 999px;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #ffe8d5;
   }
 
-  .product-card-badge--shop {
-    background: #ffb200;
-    color: #2d3339;
+  .agency-kicker--sell {
+    color: #ffe8d5;
   }
 
-  .product-card-content {
-    display: flex;
-    flex-direction: column;
-    gap: 1.25rem;
-  }
-
-  .product-card-header {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-  }
-
-  .product-icon-wrap {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 56px;
-    height: 56px;
-    border-radius: 1rem;
-    background: #ffffff;
-    border: 4px solid rgba(0, 204, 7, 0.22);
-    flex-shrink: 0;
-  }
-
-  .product-icon-wrap--shop {
-    border-color: rgba(255, 178, 0, 0.22);
-  }
-
-  .product-icon {
-    font-size: 1.75rem;
+  .agency-kicker--conty {
     color: #00cc07;
   }
 
-  .product-icon-wrap--shop .product-icon {
-    color: #ffb200;
+  .agency-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
   }
 
-  .product-icon-img {
-    width: 100%;
-    height: auto;
+  .agency-logo {
+    width: 44px;
+    height: 44px;
     object-fit: contain;
-    display: block;
+    background: #fff;
+    border-radius: 0.75rem;
+    padding: 0.3rem;
   }
 
-  .product-name {
-    font-size: 1.5rem;
-    font-weight: 700;
+  .agency-logo--sell {
+    background: #fff;
+  }
+
+  .agency-name {
+    margin: 0 0 0.85rem;
+    font-size: 1.85rem;
+    font-weight: 800;
     color: var(--white);
-    margin: 0;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
   }
 
-  .product-tagline {
-    font-size: 0.9rem;
-    color: #00cc07;
-    margin: 0.15rem 0 0;
-    font-weight: 500;
-  }
-
-  .product-tagline--shop {
-    color: #ffb200;
-  }
-
-  .product-description {
-    font-size: 1rem;
-    color: rgba(255, 255, 255, 0.55);
-    line-height: 1.65;
-    margin: 0;
+  .agency-line {
+    margin: 0 0 1.25rem;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.62);
     font-weight: 400;
   }
 
-  .product-features {
+  .agency-points {
     list-style: none;
     padding: 0;
-    margin: 0;
+    margin: 0 0 1.5rem;
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    gap: 0.55rem;
   }
 
-  .product-features li {
+  .agency-points li {
     display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 0.95rem;
-    color: rgba(255, 255, 255, 0.65);
+    align-items: flex-start;
+    gap: 0.55rem;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.98rem;
     font-weight: 400;
+    line-height: 1.45;
   }
 
-  .product-feature-check {
-    color: #4ade80;
-    font-weight: 700;
+  .point-check {
+    color: #ffe8d5;
+    display: flex;
+    margin-top: 0.15rem;
     flex-shrink: 0;
-    display: flex;
   }
 
-  .product-cta-row {
-    display: flex;
-    align-items: center;
-    gap: 1.5rem;
-    margin-top: 0.5rem;
-    flex-wrap: wrap;
+  .point-check--sell {
+    color: #ffe8d5;
   }
 
-  .product-cta-btn {
+  .point-check--conty {
+    color: #00cc07;
+  }
+
+  .agency-cta {
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
-    padding: 0.75rem 1.5rem;
-    border-radius: 0.65rem;
-    background: #00cc07;
-    color: #082109;
+    gap: 0.45rem;
+    padding: 0.8rem 1.25rem;
+    border-radius: 0.7rem;
     font-size: 0.95rem;
     font-weight: 700;
     text-decoration: none;
     transition:
-      background 0.2s ease,
-      box-shadow 0.2s ease,
-      transform 0.2s ease;
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
   }
 
-  .product-cta-btn:hover {
-    background: #00e608;
-    box-shadow: 0 4px 20px rgba(0, 204, 7, 0.4);
-    transform: translateY(-2px);
+  .agency-cta--sell {
+    background: #ffe8d5;
+    color: #2f081b;
   }
 
-  .product-cta-btn:visited {
+  .agency-cta--sell:visited {
+    color: #2f081b;
+  }
+
+  .agency-cta--conty {
+    background: #00cc07;
     color: #082109;
   }
 
-  .product-cta-btn--shop {
-    background: #ffb200;
-    color: #2d3339;
+  .agency-cta--conty:visited {
+    color: #082109;
   }
 
-  .product-cta-btn--shop:hover {
-    background: #ffc233;
-    box-shadow: 0 4px 20px rgba(255, 178, 0, 0.4);
+  .agency-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
   }
 
-  .product-cta-btn--shop:visited {
-    color: #2d3339;
-  }
-
-  .product-cta-arrow {
-    transition: transform 0.2s ease;
+  .agency-cta-arrow {
     display: flex;
+    transition: transform 0.2s ease;
   }
 
-  .product-cta-btn:hover .product-cta-arrow {
+  .agency-cta:hover .agency-cta-arrow {
     transform: translateX(4px);
   }
 
-  .product-status {
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    font-size: 0.8rem;
-    color: rgba(255, 255, 255, 0.4);
-    font-weight: 500;
+  .chat,
+  .report {
+    background: #101426;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 1.15rem;
+    padding: 1.15rem;
   }
 
-  .product-status-dot {
+  .agency-card--sell .chat {
+    background: #240614;
+    border-color: rgba(255, 232, 213, 0.16);
+  }
+
+  .chat-top {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 0.9rem;
+  }
+
+  .chat-dot {
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: #4ade80;
-    animation: blink 2s ease-in-out infinite;
+    background: #ffe8d5;
   }
 
-  .product-status-dot--yellow {
-    background: #facc15;
-  }
-
-  @keyframes blink {
-    0%,
-    100% {
-      opacity: 1;
-    }
-    50% {
-      opacity: 0.3;
-    }
-  }
-
-  /* ===== SHARED PHONE MOCKUP BASE ===== */
-  .product-card-visual {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  /* ===== CONTY PHONE MOCKUP ===== */
-  .conty-phone-wrap {
-    position: relative;
-    display: flex;
-    justify-content: center;
-  }
-
-  .conty-phone-glow {
-    position: absolute;
-    inset: -24px;
-    background: rgba(0, 204, 7, 0.1);
-    border-radius: 3rem;
-    filter: blur(20px);
-    pointer-events: none;
-  }
-
-  .conty-phone-outer {
-    position: relative;
-    background: #082109;
-    border-radius: 2.5rem;
-    padding: 14px;
-    border: 4px solid #082109;
-    box-shadow:
-      0 24px 60px rgba(0, 0, 0, 0.5),
-      0 0 0 1px rgba(0, 204, 7, 0.15);
-    width: 200px;
-  }
-
-  .conty-phone-screen {
-    background: white;
-    border-radius: 2rem;
-    overflow: hidden;
-    font-family: system-ui, sans-serif;
-  }
-
-  .conty-screen-header {
-    background: #00cc07;
-    padding: 16px 16px 28px;
-  }
-
-  .conty-screen-header-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-
-  .conty-screen-hi {
-    color: rgba(255, 255, 255, 0.8);
-    font-size: 0.6rem;
-    font-weight: 500;
-    margin: 0 0 1px;
-  }
-
-  .conty-screen-panel {
-    color: white;
-    font-size: 0.85rem;
-    font-weight: 700;
-    margin: 0;
-  }
-
-  .conty-screen-icon-box {
-    background: rgba(255, 255, 255, 0.2);
-    border-radius: 0.6rem;
-    padding: 6px;
-    display: flex;
-  }
-
-  .conty-screen-body {
-    padding: 0 12px;
-    margin-top: -16px;
-  }
-
-  .conty-goal-card {
-    background: white;
-    border-radius: 1rem;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
-    padding: 10px 12px;
-    margin-bottom: 10px;
-  }
-
-  .conty-goal-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 6px;
-  }
-
-  .conty-goal-label {
-    font-size: 0.55rem;
-    color: #6b7280;
+  .bubble {
+    max-width: 92%;
+    padding: 0.7rem 0.85rem;
+    border-radius: 0.85rem;
+    font-size: 0.88rem;
+    line-height: 1.4;
+    margin-bottom: 0.55rem;
     font-weight: 500;
   }
 
-  .conty-goal-pct {
-    font-size: 0.55rem;
+  .bubble--in {
+    background: rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.82);
+  }
+
+  .bubble--out {
+    margin-left: auto;
+    background: rgba(255, 232, 213, 0.16);
+    color: #ffe8d5;
+  }
+
+  .bubble--close {
     font-weight: 700;
+    color: #ffe8d5;
+  }
+
+  .report-kicker {
+    margin: 0 0 1rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
     color: #00cc07;
+    font-weight: 700;
   }
 
-  .conty-goal-track {
-    height: 8px;
-    background: #f3f4f6;
-    border-radius: 999px;
-    overflow: hidden;
-    margin-bottom: 4px;
-  }
-
-  .conty-goal-fill {
-    height: 100%;
-    width: 72%;
-    background: #00cc07;
-    border-radius: 999px;
-  }
-
-  .conty-goal-amount {
-    font-size: 0.5rem;
-    color: #9ca3af;
-  }
-
-  .conty-tx-list {
+  .report-figure {
     display: flex;
-    flex-direction: column;
-    gap: 5px;
-    padding-bottom: 16px;
-  }
-
-  .conty-tx-row {
-    display: flex;
-    align-items: center;
     justify-content: space-between;
-    background: #f9fafb;
-    border-radius: 0.6rem;
-    padding: 7px 10px;
-  }
-
-  .conty-tx-concept {
-    font-size: 0.55rem;
-    color: #374151;
-    font-weight: 500;
-  }
-
-  .conty-tx-val {
-    font-size: 0.55rem;
-    font-weight: 700;
-  }
-
-  .conty-tx-val--in {
-    color: #00cc07;
-  }
-
-  .conty-tx-val--out {
-    color: #d41500;
-  }
-
-  .conty-phone-shadow {
-    position: absolute;
-    bottom: -8px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 80px;
-    height: 4px;
-    background: #082109;
-    border-radius: 999px;
-    opacity: 0.2;
-    filter: blur(3px);
-  }
-
-  /* ===== SHOP PHONE MOCKUP ===== */
-  .shop-phone-wrap {
-    position: relative;
-    display: flex;
-    justify-content: center;
-  }
-
-  .shop-phone-glow {
-    position: absolute;
-    inset: -24px;
-    background: rgba(255, 178, 0, 0.1);
-    border-radius: 3rem;
-    filter: blur(20px);
-    pointer-events: none;
-  }
-
-  .shop-phone-outer {
-    position: relative;
-    background: #2d3339;
-    border-radius: 2.5rem;
-    padding: 14px;
-    border: 4px solid #2d3339;
-    box-shadow:
-      0 24px 60px rgba(0, 0, 0, 0.5),
-      0 0 0 1px rgba(255, 178, 0, 0.15);
-    width: 200px;
-  }
-
-  .shop-phone-screen {
-    background: white;
-    border-radius: 2rem;
-    overflow: hidden;
-    font-family: system-ui, sans-serif;
-  }
-
-  .shop-screen-header {
-    background: #ffb200;
-    padding: 16px 16px 28px;
-  }
-
-  .shop-screen-header-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-
-  .shop-screen-hi {
-    color: #2d333940;
-    font-size: 0.6rem;
-    font-weight: 500;
-    margin: 0 0 1px;
-  }
-
-  .shop-screen-panel {
-    color: #2d3339;
-    font-size: 0.85rem;
-    font-weight: 700;
-    margin: 0;
-  }
-
-  .shop-screen-icon-box {
-    background: rgba(255, 255, 255, 0.2);
-    border-radius: 0.6rem;
-    padding: 6px;
-    display: flex;
-  }
-
-  .shop-screen-body {
-    padding: 0 12px;
-    margin-top: -16px;
-    padding-bottom: 16px;
-  }
-
-  .shop-product-card {
-    background: white;
-    border-radius: 1rem;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
-    padding: 10px;
-    margin-bottom: 8px;
-    display: flex;
-    gap: 10px;
-    align-items: center;
-  }
-
-  .shop-product-img {
-    width: 44px;
-    height: 44px;
-    border-radius: 0.6rem;
-    flex-shrink: 0;
-  }
-
-  .shop-product-img--1 {
-    background: linear-gradient(135deg, rgba(255, 178, 0, 0.25), rgba(255, 178, 0, 0.08));
-  }
-
-  .shop-product-img--2 {
-    background: linear-gradient(135deg, rgba(255, 178, 0, 0.15), rgba(45, 51, 57, 0.08));
-  }
-
-  .shop-product-info {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-
-  .shop-product-name-line {
-    height: 7px;
-    background: #f3f4f6;
-    border-radius: 999px;
-    width: 75%;
-  }
-
-  .shop-product-price {
-    font-size: 0.6rem;
-    font-weight: 700;
-    color: #ffb200;
-  }
-
-  .shop-product-btn {
-    font-size: 0.5rem;
-    font-weight: 600;
-    background: #ffb200;
-    color: #2d3339;
-    border-radius: 4px;
-    padding: 3px 8px;
-    width: fit-content;
-  }
-
-  .shop-cart-badge {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    background: #ffb200;
-    color: #2d3339;
-    font-size: 0.55rem;
-    font-weight: 700;
-    border-radius: 0.7rem;
-    padding: 8px 12px;
-    margin-top: 2px;
-  }
-
-  .shop-phone-shadow {
-    position: absolute;
-    bottom: -8px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 80px;
-    height: 4px;
-    background: #2d3339;
-    border-radius: 999px;
-    opacity: 0.2;
-    filter: blur(3px);
-  }
-
-  /* Coming Soon */
-  .products-coming-soon {
-    margin-top: 0;
-  }
-
-  .coming-soon-card {
-    display: flex;
-    align-items: center;
     gap: 1rem;
-    background: rgba(255, 255, 255, 0.02);
-    border: 1px dashed rgba(255, 255, 255, 0.1);
-    border-radius: 1rem;
-    padding: 1.5rem 2rem;
+    margin: 0 0 0.7rem;
+    padding-bottom: 0.7rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.85rem;
   }
 
-  .coming-soon-icon {
-    font-size: 2rem;
-    flex-shrink: 0;
-    display: flex;
-    color: #00cc07;
-  }
-
-  .coming-soon-title {
-    font-size: 1.05rem;
-    font-weight: 700;
+  .report-figure span {
     color: var(--white);
-    margin: 0 0 0.25rem;
+    font-weight: 700;
+    text-align: right;
   }
 
-  .coming-soon-text {
-    font-size: 0.9rem;
-    color: rgba(255, 255, 255, 0.45);
-    margin: 0;
-    font-weight: 400;
+  .report-advice {
+    margin: 0.4rem 0 0;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.92rem;
     line-height: 1.5;
+    font-weight: 400;
   }
 
-  @media screen and (max-width: 1024px) {
-    .product-card {
-      grid-template-columns: 1fr;
-      gap: 2rem;
-    }
+  .agencies-note {
+    position: relative;
+    z-index: 1;
+    max-width: 680px;
+    margin: 2rem auto 0;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 1rem;
+    line-height: 1.6;
+    font-weight: 400;
+  }
 
-    .product-card-visual {
-      order: -1;
+  @media screen and (max-width: 900px) {
+    .agency-card {
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
     }
   }
 
   @media screen and (max-width: 768px) {
-    .products {
+    .agencies {
       padding: 4rem 1rem;
     }
 
-    .products-title {
+    .agencies-title,
+    .agency-name {
       font-size: var(--40-pt);
     }
 
-    .product-card {
-      padding: 2rem 1.5rem;
-      padding-top: 4rem;
-    }
-
-    .product-visual-mockup {
-      max-width: 300px;
-    }
-
-    .product-cta-row {
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 0.75rem;
-    }
-
-    .coming-soon-card {
-      flex-direction: column;
-      text-align: center;
+    .agency-card {
       padding: 1.5rem;
+    }
+
+    .agency-cta {
+      width: 100%;
+      justify-content: center;
     }
   }
 </style>
