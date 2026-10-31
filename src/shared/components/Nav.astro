@@ -10,15 +10,15 @@ const { isFixed = true } = Astro.props
 ---
 
 <nav class:list=`nav ${isFixed ? 'nav--fixed' : ''}` transition:persist>
-  <div class='wrapper nav-wrapper' data-aos='zoom-in'>
+  <div class='nav-shell' data-aos='zoom-in'>
     <a href='/' class='nav-logo'>
-      <Image src={logoBg} width={32} height={32} alt='Logo de Gadmin' loading='eager' />
+      <Image src={logoBg} width={28} height={28} alt='Logo de Gadmin' loading='eager' class='nav-logo-mark' />
       <p class='nav-logo-title'>Gadmin</p>
     </a>
     <div class='nav-buttons'>
-      <a href='#services' class='nav-link hide-on-mobile'> Servicios </a>
-      <a href='#products' class='nav-link hide-on-mobile'> Productos </a>
-      <a href='#process' class='nav-link hide-on-mobile'> Proceso </a>
+      <a href='#agencias' class='nav-link hide-on-mobile'> Agencias </a>
+      <a href='#valor' class='nav-link hide-on-mobile'> Resultados </a>
+      <a href='#proceso' class='nav-link hide-on-mobile'> Cómo funciona </a>
       <a href='#contact' class='nav-cta-btn cta--track' id='nav-contact-btn'> Contáctanos </a>
     </div>
   </div>
@@ -40,32 +40,45 @@ const { isFixed = true } = Astro.props
 
 <style>
   .nav {
-    width: 100%;
-    background-color: transparent;
-    transition: 0.2s ease background-color;
     z-index: 100;
+    width: 100%;
   }
 
   .nav--fixed {
     position: fixed;
-    top: 0;
+    top: 0.85rem;
     left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    padding: 0 1rem;
+    pointer-events: none;
+    background: transparent;
   }
 
-  .nav:not(.nav--fixed),
-  body.scrolled .nav {
-    background-color: rgba(22, 20, 45, 0.8);
-    backdrop-filter: blur(20px) saturate(180%);
-    -webkit-backdrop-filter: blur(20px) saturate(180%);
-    box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.12);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-  }
-
-  .nav-wrapper {
+  .nav-shell {
+    pointer-events: auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0.75rem 1rem;
+    gap: 1.75rem;
+    width: min(52rem, 100%);
+    padding: 0.4rem 0.45rem 0.4rem 0.85rem;
+    border-radius: 999px;
+    background: rgba(5, 8, 28, 0.72);
+    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow:
+      0 10px 32px rgba(0, 0, 0, 0.35),
+      inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+
+  :global(body.scrolled) .nav-shell {
+    background: rgba(5, 8, 28, 0.88);
+    box-shadow:
+      0 14px 40px rgba(0, 0, 0, 0.45),
+      inset 0 1px 0 rgba(255, 255, 255, 0.06);
   }
 
   .nav-buttons {
@@ -78,8 +91,21 @@ const { isFixed = true } = Astro.props
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    gap: 0.5rem;
+    gap: 0.45rem;
     text-decoration: none;
+    background: none;
+    border: none;
+  }
+
+  .nav-logo :global(img) {
+    display: block;
+    width: 28px;
+    height: 28px;
+    border: none;
+    outline: none;
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
   }
 
   .nav-logo-title {
@@ -104,7 +130,7 @@ const { isFixed = true } = Astro.props
   }
 
   .nav-link:hover {
-    color: var(--white);
+    color: var(--primary-lighter);
   }
 
   .nav-link:visited {
@@ -112,15 +138,15 @@ const { isFixed = true } = Astro.props
   }
 
   .nav-link:visited:hover {
-    color: var(--white);
+    color: var(--primary-lighter);
   }
 
   .nav-cta-btn {
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
-    padding: 0.5rem 1.1rem;
-    border-radius: 0.5rem;
+    padding: 0.55rem 1.15rem;
+    border-radius: 999px;
     background: var(--primary);
     color: var(--white);
     font-size: 0.85rem;
@@ -133,7 +159,7 @@ const { isFixed = true } = Astro.props
 
   .nav-cta-btn:hover {
     background: var(--primary-lighter);
-    box-shadow: 0 4px 12px rgba(77, 93, 239, 0.3);
+    box-shadow: 0 4px 16px rgba(0, 81, 255, 0.4);
   }
 
   .nav-cta-btn:visited {
@@ -145,8 +171,13 @@ const { isFixed = true } = Astro.props
   }
 
   @media screen and (max-width: 768px) {
-    .nav-wrapper {
-      padding: 0.6rem 0.75rem;
+    .nav--fixed {
+      top: 0.6rem;
+    }
+
+    .nav-shell {
+      gap: 0.75rem;
+      padding: 0.35rem 0.35rem 0.35rem 0.7rem;
     }
 
     .nav-cta-btn {
