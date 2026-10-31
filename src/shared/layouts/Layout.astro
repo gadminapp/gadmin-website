@@ -92,6 +92,18 @@ const { title, description, preload, canonical, image, withSEO = false, withMeta
       window.addEventListener('scroll', handleScroll)
 
       aosInit()
+
+      // Page Up/Down uses the root scroll-behavior. Smooth scrolling lets that
+      // keystroke drag the page sideways when a section is mid-animation.
+      const pagingKeys = new Set(['PageDown', 'PageUp', 'Home', 'End'])
+      window.addEventListener('keydown', (event) => {
+        if (!pagingKeys.has(event.key)) return
+        document.documentElement.style.scrollBehavior = 'auto'
+      })
+      window.addEventListener('keyup', (event) => {
+        if (!pagingKeys.has(event.key)) return
+        document.documentElement.style.scrollBehavior = ''
+      })
     </script>
     <style is:global>
       /* AOS sets opacity:0 on [data-aos]. Keep copy visible if the module fails to load. */
@@ -99,6 +111,10 @@ const { title, description, preload, canonical, image, withSEO = false, withMeta
         opacity: 1 !important;
         transform: none !important;
         transition: none !important;
+      }
+
+      [data-aos] {
+        overflow-anchor: none;
       }
 
       :root {
@@ -141,12 +157,15 @@ const { title, description, preload, canonical, image, withSEO = false, withMeta
         background-size: 224px;
         scrollbar-gutter: stable;
         scroll-behavior: smooth;
+        overflow-x: clip;
       }
 
       html,
       body {
         padding: 0;
         margin: 0;
+        max-width: 100%;
+        overflow-x: clip;
       }
 
       h1,

@@ -64,7 +64,9 @@ import Icon from '@/shared/components/Icon.astro'
   .hero {
     position: relative;
     min-height: 100vh;
-    overflow: hidden;
+    width: 100%;
+    max-width: 100%;
+    overflow: clip;
     display: flex;
     align-items: center;
   }
@@ -78,6 +80,7 @@ import Icon from '@/shared/components/Icon.astro'
     position: absolute;
     inset: 0;
     z-index: 0;
+    overflow: clip;
     background: linear-gradient(160deg, #0d0b1a 0%, #16142d 40%, #1a1745 70%, #16142d 100%);
   }
 
@@ -120,6 +123,7 @@ import Icon from '@/shared/components/Icon.astro'
     height: 300px;
     top: 40%;
     left: 50%;
+    translate: -50% -50%;
     background: rgba(61, 220, 132, 0.07);
     animation: pulse-glow 12s ease-in-out infinite;
   }
@@ -127,12 +131,10 @@ import Icon from '@/shared/components/Icon.astro'
   @keyframes pulse-glow {
     0%,
     100% {
-      opacity: 0.5;
-      transform: scale(1);
+      opacity: 0.45;
     }
     50% {
       opacity: 1;
-      transform: scale(1.15);
     }
   }
 
@@ -249,7 +251,7 @@ import Icon from '@/shared/components/Icon.astro'
   }
 
   .hero-cta-btn:hover {
-    transform: translateY(-2px) scale(1.02);
+    transform: translateY(-2px);
     box-shadow: 0 8px 32px rgba(77, 93, 239, 0.45);
   }
 
