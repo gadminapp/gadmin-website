@@ -94,6 +94,13 @@ const { title, description, preload, canonical, image, withSEO = false, withMeta
       aosInit()
     </script>
     <style is:global>
+      /* AOS sets opacity:0 on [data-aos]. Keep copy visible if the module fails to load. */
+      html:not(.aos-ready) [data-aos] {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+
       :root {
         --white: #ffffff;
         --primary: #0051FF;
