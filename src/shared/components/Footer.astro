@@ -2,7 +2,9 @@
 import logoBg from '@/assets/img/logo-dark.webp'
 import LinkedIn from '@/shared/components/icons/LinkedIn.astro'
 import { Image } from 'astro:assets'
+import Facebook from './icons/Facebook.astro'
 import Instagram from './icons/Instagram.astro'
+import TikTok from './icons/TikTok.astro'
 ---
 
 <footer>
@@ -13,22 +15,23 @@ import Instagram from './icons/Instagram.astro'
         <div>
           <p class='footer-agency-name'>Gadmin</p>
           <p class='footer-agency-tagline'>
-            Atención, claridad y crecimiento para quien dirige el negocio
+            Agencia de crecimiento: ventas, finanzas, marketing y software a medida
           </p>
         </div>
       </div>
       <div class='footer-agency-links'>
         <div class='footer-link-group'>
           <p class='footer-link-group-title'>Navegación</p>
-          <a href='#agencias'>Agencias</a>
+          <a href='#agencias'>Qué hacemos</a>
           <a href='#valor'>Resultados</a>
           <a href='#proceso'>Cómo funciona</a>
           <a href='#contact'>Contacto</a>
         </div>
         <div class='footer-link-group'>
-          <p class='footer-link-group-title'>Agencias</p>
-          <a href='#sell' class='footer-link--sell'>Sell · Atención 24/7</a>
+          <p class='footer-link-group-title'>Equipos</p>
+          <a href='#sell' class='footer-link--sell'>Sell · Atención con IA</a>
           <a href='#conty'>Conty · Finanzas</a>
+          <a href='#studio'>Studio · Marketing y software</a>
         </div>
         <div class='footer-link-group'>
           <p class='footer-link-group-title'>Síguenos</p>
@@ -48,6 +51,22 @@ import Instagram from './icons/Instagram.astro'
               aria-label='Instagram'
             >
               <Instagram size={20} color='#FFFFFF' />
+            </a>
+            <a
+              href='https://www.tiktok.com/@gadmin.app'
+              target='_blank'
+              rel='noopener noreferrer'
+              aria-label='TikTok'
+            >
+              <TikTok size={20} color='#FFFFFF' />
+            </a>
+            <a
+              href='https://www.facebook.com/gadminapp'
+              target='_blank'
+              rel='noopener noreferrer'
+              aria-label='Facebook'
+            >
+              <Facebook size={20} color='#FFFFFF' />
             </a>
           </div>
         </div>

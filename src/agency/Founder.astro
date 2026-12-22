@@ -1,0 +1,138 @@
+---
+import founderPng from '@/assets/img/orlandobricenob.png'
+import founderWebp from '@/assets/img/orlandobricenob.webp'
+import Icon from '@/shared/components/Icon.astro'
+---
+
+<section class='founder' id='fundador'>
+  <div class='wrapper'>
+    <div class='founder-card' data-aos='fade-up'>
+      <picture>
+        <source srcset={founderWebp.src} type='image/webp' />
+        <img
+          src={founderPng.src}
+          width='88'
+          height='88'
+          alt='Orlando Briceño, fundador de Gadmin'
+          class='founder-photo'
+          loading='lazy'
+          decoding='async'
+        />
+      </picture>
+      <div class='founder-body'>
+        <span class='founder-label'>Quién está detrás</span>
+        <p class='founder-quote'>
+          “Un negocio no necesita más herramientas. Necesita más ventas y saber qué hacer mañana. La
+          tecnología es solo el medio para llegar ahí.”
+        </p>
+        <p class='founder-name'>
+          Orlando Briceño <span>· Fundador de Gadmin</span>
+        </p>
+        <a
+          href='https://orlandobricenob.com'
+          target='_blank'
+          rel='noopener noreferrer'
+          class='founder-link'
+          id='founder-link'
+        >
+          Conoce a Orlando
+          <Icon name='arrow-right' size={16} />
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .founder {
+    padding: 5rem 1rem 1rem;
+    background: #f7f6f3;
+  }
+
+  .founder-card {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.75rem;
+    padding: 2.25rem;
+    border-radius: 1.5rem;
+    background: var(--shade-03);
+  }
+
+  .founder-photo {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 2px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .founder-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+
+  .founder-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .founder-quote {
+    margin: 0;
+    font-size: 1.3rem;
+    line-height: 1.45;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--white);
+  }
+
+  .founder-name {
+    margin: 0;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--white);
+  }
+
+  .founder-name span {
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.55);
+  }
+
+  .founder-link,
+  .founder-link:visited {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--accent);
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .founder-link:hover {
+    text-decoration: underline;
+  }
+
+  @media screen and (max-width: 768px) {
+    .founder {
+      padding: 4rem 1rem 0;
+    }
+
+    .founder-card {
+      flex-direction: column;
+      padding: 1.75rem 1.5rem;
+      gap: 1.25rem;
+    }
+
+    .founder-quote {
+      font-size: 1.12rem;
+    }
+  }
+</style>

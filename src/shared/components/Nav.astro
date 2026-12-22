@@ -12,11 +12,18 @@ const { isFixed = true } = Astro.props
 <nav class:list=`nav ${isFixed ? 'nav--fixed' : ''}` transition:persist>
   <div class='nav-shell' data-aos='zoom-in'>
     <a href='/' class='nav-logo'>
-      <Image src={logoBg} width={28} height={28} alt='Logo de Gadmin' loading='eager' class='nav-logo-mark' />
+      <Image
+        src={logoBg}
+        width={28}
+        height={28}
+        alt='Logo de Gadmin'
+        loading='eager'
+        class='nav-logo-mark'
+      />
       <p class='nav-logo-title'>Gadmin</p>
     </a>
     <div class='nav-buttons'>
-      <a href='#agencias' class='nav-link hide-on-mobile'> Agencias </a>
+      <a href='#agencias' class='nav-link hide-on-mobile'> Qué hacemos </a>
       <a href='#valor' class='nav-link hide-on-mobile'> Resultados </a>
       <a href='#proceso' class='nav-link hide-on-mobile'> Cómo funciona </a>
       <a href='#contact' class='nav-cta-btn cta--track' id='nav-contact-btn'> Contáctanos </a>

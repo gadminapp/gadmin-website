@@ -1,6 +1,7 @@
 ---
 import AgencyHero from '@/agency/AgencyHero.astro'
 import Contact from '@/agency/Contact.astro'
+import Founder from '@/agency/Founder.astro'
 import Process from '@/agency/Process.astro'
 import Products from '@/agency/Products.astro'
 import Services from '@/agency/Services.astro'
@@ -12,8 +13,8 @@ import Layout from '@/shared/layouts/Layout.astro'
 ---
 
 <Layout
-  title='Gadmin — Sell y Conty | Atención 24/7 y finanzas para hacer crecer tu negocio'
-  description='Gadmin opera la atención comercial y las finanzas de tu negocio. Gadmin Sell te cierra las ventas en WhatsApp 24/7. Gadmin Conty te ayuda con cada ingreso y gasto para decidir cómo crecer y recuperar tu tiempo.'
+  title='Gadmin — Agencia de crecimiento: ventas, finanzas, marketing y software a medida'
+  description='Gadmin es la agencia que hace crecer tu negocio. Gadmin Sell atiende y cierra tus ventas con IA las 24 horas. Gadmin Conty mide tus finanzas y te dice cómo crecer. Gadmin Studio crea tu web, tu contenido, tus anuncios y el software a medida que tu operación necesita.'
   withSEO={true}
 >
   <AgencySchema slot='schema' />
@@ -23,6 +24,7 @@ import Layout from '@/shared/layouts/Layout.astro'
   <Services />
   <WhyUs />
   <Process />
+  <Founder />
   <Contact />
   <Footer />
 </Layout>

@@ -1,5 +1,6 @@
 ---
 import contyLogoBg from '@/assets/img/conty-logo.webp'
+import studioLogoBg from '@/assets/img/logo-light.webp'
 import sellLogoBg from '@/assets/img/sell-logo.webp'
 import Icon from '@/shared/components/Icon.astro'
 ---
@@ -7,44 +8,64 @@ import Icon from '@/shared/components/Icon.astro'
 <section class='agencies' id='agencias'>
   <div class='wrapper'>
     <div class='agencies-header' data-aos='fade-up'>
-      <span class='agencies-label'>Las agencias de Gadmin</span>
+      <span class='agencies-label'>Qué hacemos</span>
       <h2 class='agencies-title'>
-        Dos equipos. Un resultado: <span>tu negocio libre para crecer</span>
+        Tres equipos. Un resultado: <span>tu negocio vendiendo más</span>
       </h2>
       <p class='agencies-subtitle'>
         Sell se ocupa de que cada cliente reciba respuesta y cada conversación pueda cerrar. Conty
-        se ocupa de que cada centavo que entra y sale quede claro, medido y convertido en una decisión.
+        se ocupa de que cada centavo que entra y sale quede medido y convertido en una decisión.
+        Studio construye lo que hace falta para que te encuentren y tu operación corra.
       </p>
     </div>
 
     <div class='agency-list'>
-      <article class='agency-card agency-card--sell' id='sell' data-aos='fade-up' data-aos-delay='80'>
+      <article
+        class='agency-card agency-card--sell'
+        id='sell'
+        data-aos='fade-up'
+        data-aos-delay='80'
+      >
         <div class='agency-card-main'>
           <div class='agency-brand'>
-            <img src={sellLogoBg.src} alt='' class='agency-logo agency-logo--sell' width='44' height='44' />
+            <img
+              src={sellLogoBg.src}
+              alt=''
+              class='agency-logo agency-logo--sell'
+              width='44'
+              height='44'
+            />
             <p class='agency-kicker agency-kicker--sell'>Gadmin Sell</p>
           </div>
-          <h3 class='agency-name'>Atención comercial 24/7</h3>
+          <h3 class='agency-name'>Atención comercial con IA, 24/7</h3>
           <p class='agency-line'>
-            Tu negocio nunca duerme: respondemos al instante, resolvemos objeciones y cerramos
-            ventas en WhatsApp a cualquier hora.
+            Tu negocio nunca duerme: un agente de IA entrenado con tu catálogo responde al instante,
+            resuelve objeciones y cierra ventas en WhatsApp a cualquier hora.
           </p>
           <ul class='agency-points'>
             <li>
-              <span class='point-check point-check--sell'><Icon name='check' size={16} strokeWidth={3} /></span>
+              <span class='point-check point-check--sell'
+                ><Icon name='check' size={16} strokeWidth={3} /></span
+              >
               Atención continua para que ningún cliente se quede esperando
             </li>
             <li>
-              <span class='point-check point-check--sell'><Icon name='check' size={16} strokeWidth={3} /></span>
+              <span class='point-check point-check--sell'
+                ><Icon name='check' size={16} strokeWidth={3} /></span
+              >
+              Una persona de nuestro equipo supervisa y toma los casos difíciles
+            </li>
+            <li>
+              <span class='point-check point-check--sell'
+                ><Icon name='check' size={16} strokeWidth={3} /></span
+              >
               Seguimiento, catálogo, objeciones y cierre dentro del mismo chat
             </li>
             <li>
-              <span class='point-check point-check--sell'><Icon name='check' size={16} strokeWidth={3} /></span>
+              <span class='point-check point-check--sell'
+                ><Icon name='check' size={16} strokeWidth={3} /></span
+              >
               Ventas que siguen entrando cuando la tienda ya cerró
-            </li>
-            <li>
-              <span class='point-check point-check--sell'><Icon name='check' size={16} strokeWidth={3} /></span>
-              Tú recuperas las horas que hoy se van en contestar mensajes
             </li>
           </ul>
           <a href='#contact' class='agency-cta agency-cta--sell' id='agency-sell-cta'>
@@ -59,14 +80,21 @@ import Icon from '@/shared/components/Icon.astro'
               WhatsApp · Sell
             </div>
             <div class='bubble bubble--in'>¿Sigue disponible el body negro en M?</div>
-            <div class='bubble bubble--out'>Sí, en M. Te armo el look con el complemento que más se lleva.</div>
+            <div class='bubble bubble--out'>
+              Sí, en M. Te armo el look con el complemento que más se lleva.
+            </div>
             <div class='bubble bubble--in'>Perfecto, ¿me lo apartas?</div>
             <div class='bubble bubble--out bubble--close'>Listo. Venta cerrada · 9:41 p. m.</div>
           </div>
         </div>
       </article>
 
-      <article class='agency-card agency-card--conty' id='conty' data-aos='fade-up' data-aos-delay='160'>
+      <article
+        class='agency-card agency-card--conty'
+        id='conty'
+        data-aos='fade-up'
+        data-aos-delay='160'
+      >
         <div class='agency-card-main'>
           <div class='agency-brand'>
             <img src={contyLogoBg.src} alt='' class='agency-logo' width='44' height='44' />
@@ -120,11 +148,76 @@ import Icon from '@/shared/components/Icon.astro'
           </div>
         </div>
       </article>
+
+      <article
+        class='agency-card agency-card--studio'
+        id='studio'
+        data-aos='fade-up'
+        data-aos-delay='240'
+      >
+        <div class='agency-card-main'>
+          <div class='agency-brand'>
+            <img src={studioLogoBg.src} alt='' class='agency-logo' width='44' height='44' />
+            <p class='agency-kicker agency-kicker--studio'>Gadmin Studio</p>
+          </div>
+          <h3 class='agency-name'>Marketing y software a medida</h3>
+          <p class='agency-line'>
+            Construimos lo que tu negocio necesita para que lo encuentren, confíen y compren: desde
+            tu web y tus redes hasta el sistema que ordena tu operación.
+          </p>
+          <ul class='agency-points'>
+            <li>
+              <span class='point-check point-check--studio'
+                ><Icon name='check' size={16} strokeWidth={3} /></span
+              >
+              Sitios web y landing pages pensados para convertir visitas en clientes
+            </li>
+            <li>
+              <span class='point-check point-check--studio'
+                ><Icon name='check' size={16} strokeWidth={3} /></span
+              >
+              Perfiles de redes optimizados y contenido que se ve profesional
+            </li>
+            <li>
+              <span class='point-check point-check--studio'
+                ><Icon name='check' size={16} strokeWidth={3} /></span
+              >
+              Campañas de anuncios que llevan clientes a tu chat
+            </li>
+            <li>
+              <span class='point-check point-check--studio'
+                ><Icon name='check' size={16} strokeWidth={3} /></span
+              >
+              Software a medida: sistemas internos, automatizaciones e integraciones con IA
+            </li>
+          </ul>
+          <a href='#contact' class='agency-cta agency-cta--studio' id='agency-studio-cta'>
+            Quiero una solución a medida
+            <span class='agency-cta-arrow'><Icon name='arrow-right' size={16} /></span>
+          </a>
+        </div>
+        <div class='agency-panel' aria-hidden='true'>
+          <div class='build'>
+            <p class='build-kicker'>En construcción · Software a medida</p>
+            <p class='build-title'>Sistema de almacén (WMS) para una operación de fulfillment</p>
+            <div class='build-flow'>
+              <span>Vendedor</span>
+              <span>Almacén</span>
+              <span>Despacho</span>
+              <span>Cliente</span>
+            </div>
+            <p class='build-note'>
+              Cada pedido pasa de la venta a la entrega con su estado visible para todos, y las
+              devoluciones quedan registradas.
+            </p>
+          </div>
+        </div>
+      </article>
     </div>
 
     <p class='agencies-note' data-aos='fade-up'>
-      Puedes trabajar con Sell, con Conty o con las dos. El crecimiento se acelera cuando la venta
-      que entra por WhatsApp y el dinero de la caja se leen juntos.
+      Puedes trabajar con un equipo o con los tres. El crecimiento se acelera cuando quien te trae
+      clientes, quien les vende y quien mide el dinero trabajan con los mismos datos.
     </p>
   </div>
 </section>
@@ -219,6 +312,70 @@ import Icon from '@/shared/components/Icon.astro'
 
   .agency-card--conty {
     border-color: rgba(0, 204, 7, 0.2);
+  }
+
+  .agency-card--studio {
+    border-color: rgba(20, 238, 244, 0.22);
+  }
+
+  .agency-kicker--studio,
+  .point-check--studio {
+    color: var(--accent);
+  }
+
+  .agency-cta--studio,
+  .agency-cta--studio:visited {
+    background: var(--accent);
+    color: #04222a;
+  }
+
+  .build {
+    background: #101426;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 1.15rem;
+    padding: 1.15rem;
+  }
+
+  .build-kicker {
+    margin: 0 0 0.75rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  .build-title {
+    margin: 0 0 1rem;
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
+  .build-flow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+  }
+
+  .build-flow span {
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: rgba(20, 238, 244, 0.1);
+    border: 1px solid rgba(20, 238, 244, 0.22);
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  .build-note {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.92rem;
+    line-height: 1.5;
+    font-weight: 400;
   }
 
   .agency-kicker {
