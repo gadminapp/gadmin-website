@@ -13,18 +13,88 @@ import Icon from '@/shared/components/Icon.astro'
         Tres equipos. Un resultado: <span>tu negocio vendiendo más</span>
       </h2>
       <p class='agencies-subtitle'>
-        Sell se ocupa de que cada cliente reciba respuesta y cada conversación pueda cerrar. Conty
-        se ocupa de que cada centavo que entra y sale quede medido y convertido en una decisión.
-        Studio construye lo que hace falta para que te encuentren y tu operación corra.
+        Studio construye lo que hace falta para que te encuentren y tu operación corra. Sell se
+        ocupa de que cada cliente reciba respuesta y cada conversación pueda cerrar. Conty se ocupa
+        de que cada centavo que entra y sale quede medido y convertido en una decisión.
       </p>
     </div>
 
     <div class='agency-list'>
       <article
+        class='agency-card agency-card--studio'
+        id='studio'
+        data-aos='fade-up'
+        data-aos-delay='80'
+      >
+        <div class='agency-card-main'>
+          <div class='agency-brand'>
+            <img src={studioLogoBg.src} alt='' class='agency-logo' width='44' height='44' />
+            <p class='agency-kicker agency-kicker--studio'>Gadmin Studio</p>
+          </div>
+          <h3 class='agency-name'>Marketing y software a medida</h3>
+          <p class='agency-line'>
+            Construimos lo que tu negocio necesita para que lo encuentren, confíen y compren: desde
+            tu web y tus redes hasta el sistema que ordena tu operación.
+          </p>
+          <ul class='agency-points'>
+            <li>
+              <span class='point-check point-check--studio'
+                ><Icon name='check' size={16} strokeWidth={3} /></span
+              >
+              Sitios web y landing pages pensados para convertir visitas en clientes
+            </li>
+            <li>
+              <span class='point-check point-check--studio'
+                ><Icon name='check' size={16} strokeWidth={3} /></span
+              >
+              Perfiles de redes optimizados y contenido que se ve profesional
+            </li>
+            <li>
+              <span class='point-check point-check--studio'
+                ><Icon name='check' size={16} strokeWidth={3} /></span
+              >
+              Campañas de anuncios que llevan clientes a tu chat
+            </li>
+            <li>
+              <span class='point-check point-check--studio'
+                ><Icon name='check' size={16} strokeWidth={3} /></span
+              >
+              <span
+                >Software a medida y productos propios, como
+                <a href='https://usemigas.com' target='_blank' rel='noopener' class='point-link'
+                  >useMigas</a
+                ></span
+              >
+            </li>
+          </ul>
+          <a href='#contact' class='agency-cta agency-cta--studio' id='agency-studio-cta'>
+            Quiero una solución a medida
+            <span class='agency-cta-arrow'><Icon name='arrow-right' size={16} /></span>
+          </a>
+        </div>
+        <div class='agency-panel' aria-hidden='true'>
+          <div class='build'>
+            <p class='build-kicker'>Hecho por nosotros · Software propio</p>
+            <p class='build-title'>useMigas: analítica sin cookies para los sitios de tus clientes</p>
+            <div class='build-flow'>
+              <span>Un panel</span>
+              <span>Embudos</span>
+              <span>Sin cookies</span>
+              <span>API y MCP</span>
+            </div>
+            <p class='build-note'>
+              Todos los sitios en una sola cuenta, con embudos que muestran en qué paso se pierde la
+              gente y sin banner de consentimiento. usemigas.com
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article
         class='agency-card agency-card--sell'
         id='sell'
         data-aos='fade-up'
-        data-aos-delay='80'
+        data-aos-delay='160'
       >
         <div class='agency-card-main'>
           <div class='agency-brand'>
@@ -93,7 +163,7 @@ import Icon from '@/shared/components/Icon.astro'
         class='agency-card agency-card--conty'
         id='conty'
         data-aos='fade-up'
-        data-aos-delay='160'
+        data-aos-delay='240'
       >
         <div class='agency-card-main'>
           <div class='agency-brand'>
@@ -144,71 +214,6 @@ import Icon from '@/shared/components/Icon.astro'
             <p class='report-advice'>
               El 30% duda con la talla en el chat. Una guía de medidas en la primera respuesta sube
               el cierre esta semana.
-            </p>
-          </div>
-        </div>
-      </article>
-
-      <article
-        class='agency-card agency-card--studio'
-        id='studio'
-        data-aos='fade-up'
-        data-aos-delay='240'
-      >
-        <div class='agency-card-main'>
-          <div class='agency-brand'>
-            <img src={studioLogoBg.src} alt='' class='agency-logo' width='44' height='44' />
-            <p class='agency-kicker agency-kicker--studio'>Gadmin Studio</p>
-          </div>
-          <h3 class='agency-name'>Marketing y software a medida</h3>
-          <p class='agency-line'>
-            Construimos lo que tu negocio necesita para que lo encuentren, confíen y compren: desde
-            tu web y tus redes hasta el sistema que ordena tu operación.
-          </p>
-          <ul class='agency-points'>
-            <li>
-              <span class='point-check point-check--studio'
-                ><Icon name='check' size={16} strokeWidth={3} /></span
-              >
-              Sitios web y landing pages pensados para convertir visitas en clientes
-            </li>
-            <li>
-              <span class='point-check point-check--studio'
-                ><Icon name='check' size={16} strokeWidth={3} /></span
-              >
-              Perfiles de redes optimizados y contenido que se ve profesional
-            </li>
-            <li>
-              <span class='point-check point-check--studio'
-                ><Icon name='check' size={16} strokeWidth={3} /></span
-              >
-              Campañas de anuncios que llevan clientes a tu chat
-            </li>
-            <li>
-              <span class='point-check point-check--studio'
-                ><Icon name='check' size={16} strokeWidth={3} /></span
-              >
-              Software a medida: sistemas internos, automatizaciones e integraciones con IA
-            </li>
-          </ul>
-          <a href='#contact' class='agency-cta agency-cta--studio' id='agency-studio-cta'>
-            Quiero una solución a medida
-            <span class='agency-cta-arrow'><Icon name='arrow-right' size={16} /></span>
-          </a>
-        </div>
-        <div class='agency-panel' aria-hidden='true'>
-          <div class='build'>
-            <p class='build-kicker'>En construcción · Software a medida</p>
-            <p class='build-title'>Sistema de almacén (WMS) para una operación de fulfillment</p>
-            <div class='build-flow'>
-              <span>Vendedor</span>
-              <span>Almacén</span>
-              <span>Despacho</span>
-              <span>Cliente</span>
-            </div>
-            <p class='build-note'>
-              Cada pedido pasa de la venta a la entrega con su estado visible para todos, y las
-              devoluciones quedan registradas.
             </p>
           </div>
         </div>
@@ -316,6 +321,13 @@ import Icon from '@/shared/components/Icon.astro'
 
   .agency-card--studio {
     border-color: rgba(20, 238, 244, 0.22);
+  }
+
+  .point-link {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
 
   .agency-kicker--studio,

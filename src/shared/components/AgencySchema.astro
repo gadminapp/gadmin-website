@@ -15,14 +15,14 @@ const organizationSchema = {
   '@id': 'https://gadmin.app/#organization',
   'url': 'https://gadmin.app',
   'name': 'Gadmin',
-  'alternateName': ['Gadmin Sell', 'Gadmin Conty', 'Gadmin Studio'],
+  'alternateName': ['Gadmin Studio', 'Gadmin Sell', 'Gadmin Conty'],
   'founder': {
     '@type': 'Person',
     'name': 'Orlando Briceño',
     'url': 'https://orlandobricenob.com',
   },
   'description':
-    'Agencia de crecimiento para negocios. Gadmin Sell atiende y cierra ventas con IA las 24 horas. Gadmin Conty mide las finanzas y recomienda cómo crecer. Gadmin Studio crea sitios web, contenido, campañas de anuncios y software a medida.',
+    'Agencia de crecimiento para negocios. Gadmin Studio crea sitios web, contenido, campañas de anuncios y software a medida. Gadmin Sell atiende y cierra ventas con IA las 24 horas. Gadmin Conty mide las finanzas y recomienda cómo crecer.',
   'logo': {
     '@type': 'ImageObject',
     'url': 'https://gadmin.app/logo-bg-squared-dark.png',
@@ -52,7 +52,7 @@ const professionalServiceSchema = {
   'name': 'Gadmin — Agencia de crecimiento',
   'url': 'https://gadmin.app',
   'description':
-    'Hacemos que tu negocio venda más: atendemos tus ventas con IA, medimos tus finanzas y construimos tu web, tu contenido, tus anuncios y el software a medida que necesitas.',
+    'Hacemos que tu negocio venda más: construimos tu web, tu contenido, tus anuncios y el software a medida que necesitas, atendemos tus ventas con IA y medimos tus finanzas.',
   'provider': { '@id': 'https://gadmin.app/#organization' },
   'areaServed': {
     '@type': 'Place',
@@ -77,6 +77,15 @@ const professionalServiceSchema = {
         '@type': 'Offer',
         'itemOffered': {
           '@type': 'Service',
+          'name': 'Gadmin Studio',
+          'description':
+            'Sitios web, perfiles de redes, contenido, campañas de anuncios y software a medida para negocios.',
+        },
+      },
+      {
+        '@type': 'Offer',
+        'itemOffered': {
+          '@type': 'Service',
           'name': 'Gadmin Sell',
           'description':
             'Atención comercial automatizada con IA, 24/7 en WhatsApp: respuesta, seguimiento y cierre de ventas.',
@@ -91,15 +100,6 @@ const professionalServiceSchema = {
             'Registro de ingresos y egresos, lectura de ventas por hora y producto, y recomendaciones para crecer.',
         },
       },
-      {
-        '@type': 'Offer',
-        'itemOffered': {
-          '@type': 'Service',
-          'name': 'Gadmin Studio',
-          'description':
-            'Sitios web, perfiles de redes, contenido, campañas de anuncios y software a medida para negocios.',
-        },
-      },
     ],
   },
 }
@@ -112,7 +112,7 @@ const webPageSchema = {
   'url': 'https://gadmin.app',
   'name': 'Gadmin — Agencia de crecimiento: ventas, finanzas, marketing y software a medida',
   'description':
-    'Gadmin es la agencia que hace crecer tu negocio: atención comercial con IA (Sell), finanzas y estrategia (Conty), y marketing y software a medida (Studio).',
+    'Gadmin es la agencia que hace crecer tu negocio: marketing y software a medida (Studio), atención comercial con IA (Sell), y finanzas y estrategia (Conty).',
   'isPartOf': {
     '@type': 'WebSite',
     '@id': 'https://gadmin.app/#website',
