@@ -2,6 +2,8 @@
 import contyLogoBg from '@/assets/img/conty-logo.webp'
 import studioLogoBg from '@/assets/img/logo-light.webp'
 import sellLogoBg from '@/assets/img/sell-logo.webp'
+import usemigasFunnelPng from '@/assets/img/usemigas-funnel.png'
+import usemigasFunnel from '@/assets/img/usemigas-funnel.webp'
 import Icon from '@/shared/components/Icon.astro'
 ---
 
@@ -75,13 +77,21 @@ import Icon from '@/shared/components/Icon.astro'
         <div class='agency-panel' aria-hidden='true'>
           <div class='build'>
             <p class='build-kicker'>Hecho por nosotros · Software propio</p>
-            <p class='build-title'>useMigas: analítica sin cookies para los sitios de tus clientes</p>
-            <div class='build-flow'>
-              <span>Un panel</span>
-              <span>Embudos</span>
-              <span>Sin cookies</span>
-              <span>API y MCP</span>
-            </div>
+            <p class='build-title'>
+              useMigas: analítica sin cookies para los sitios de tus clientes
+            </p>
+            <picture>
+              <source srcset={usemigasFunnel.src} type='image/webp' />
+              <img
+                src={usemigasFunnelPng.src}
+                alt=''
+                class='build-shot'
+                width={usemigasFunnel.width}
+                height={usemigasFunnel.height}
+                loading='lazy'
+                decoding='async'
+              />
+            </picture>
             <p class='build-note'>
               Todos los sitios en una sola cuenta, con embudos que muestran en qué paso se pierde la
               gente y sin banner de consentimiento. usemigas.com
@@ -380,6 +390,15 @@ import Icon from '@/shared/components/Icon.astro'
     color: var(--accent);
     font-size: 0.8rem;
     font-weight: 600;
+  }
+
+  .build-shot {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    margin-bottom: 1rem;
   }
 
   .build-note {
